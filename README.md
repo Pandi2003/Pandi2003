@@ -4,7 +4,7 @@
 
 Computer Engineering graduate from the University of Zaragoza, specialized in Computing. I build games and engines from scratch with **C++ / OpenGL / SFML**, and complete **VR experiences with Unity**. Interested in gameplay programming, engine development, computer graphics and game AI.
 
-📍 Spain · ✉️ [nicopascu20@gmail.com](mailto:nicopascu20@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/TU-USUARIO/) · 💻 [GitHub](https://github.com/Pandi2003)
+📍 Spain · ✉️ [nicopascu20@gmail.com](mailto:nicopascu20@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/nicolás-pascual-20a5812b0/) · 💻 [GitHub](https://github.com/Pandi2003)
 
 ---
 
@@ -78,11 +78,10 @@ Full PC-VR escape room experience focused on immersive interaction and usability
 - Also developed a 3D penalty minigame with animations for the kicker and goalkeeper, camera controls, transformations, lighting, mesh rendering and scene management.
 - Applied computer graphics concepts including shaders, matrices and the modern graphics pipeline.
 
-[View repository](https://github.com/Pandi2003/TODO-ENLACE-AL-REPO-DEL-MOTOR)
+[View repository](https://github.com/Pandi2003/Ascension)
 
 ### Other repositories
 
-- [Ascension](https://github.com/Pandi2003/Ascension)
 - [Pool-game](https://github.com/Pandi2003/Pool-game)
 - [Card-Games](https://github.com/Pandi2003/Card-Games)
 
@@ -98,5 +97,5 @@ Full PC-VR escape room experience focused on immersive interaction and usability
 ## Contact
 
 - Email: [nicopascu20@gmail.com](mailto:nicopascu20@gmail.com)
-- LinkedIn: [TU-USUARIO](https://www.linkedin.com/in/TU-USUARIO/)
+- LinkedIn: [Nicolás Pascual](https://www.linkedin.com/in/nicolás-pascual-20a5812b0/)
 - GitHub: [Pandi2003](https://github.com/Pandi2003)
