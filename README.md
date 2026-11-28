@@ -68,9 +68,9 @@ Full PC-VR escape room experience focused on immersive interaction and usability
 
 [View repository](https://github.com/Pandi2003/VR-EscapeRoom)
 
-### 2D Game Engine & Roguelike Football Game — C++ · OpenGL · SFML
+### ASCENSION - A complete football roguelike game
 
-ASCENSION - A complete football roguelike game.
+2D Roguelike Football Game — C++ · OpenGL · SFML.
 
 - Developed the renderer, game loop, entity management, AABB collision detection, camera system and input handling.
 - Used smart pointers and a modular architecture for memory management.
