@@ -70,7 +70,7 @@ Full PC-VR escape room experience focused on immersive interaction and usability
 
 ### 2D Game Engine & Roguelike Football Game — C++ · OpenGL · SFML
 
-2D game engine built from scratch, plus a complete football roguelike game.
+ASCENSION - A complete football roguelike game.
 
 - Developed the renderer, game loop, entity management, AABB collision detection, camera system and input handling.
 - Used smart pointers and a modular architecture for memory management.
